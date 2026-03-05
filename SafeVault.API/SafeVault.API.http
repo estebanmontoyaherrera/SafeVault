@@ -1,0 +1,6 @@
+@SafeVault.API_HostAddress = http://localhost:5147
+
+GET {{SafeVault.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
